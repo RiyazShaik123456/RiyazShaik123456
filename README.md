@@ -1,6 +1,6 @@
 <h1 align="center">Hola, <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/> I'm Riyaz Shaik</h1>
 
-<p align="center"><b>data science and GenAI</b> | Python, machine learning, NLP and RAG-based LLM applications, alongside my MLOps, DevOps and backend work CI/CD · Cloud · Kubernetes · Monitoring</p>
+<p align="center"><b>data science and GenAI</b> | Agentic AI, Python, machine learning, NLP and RAG-based LLM applications, alongside my MLOps, DevOps and backend work CI/CD · Cloud · Kubernetes · Monitoring</p>
  
 
 ### :technologist: About Me
